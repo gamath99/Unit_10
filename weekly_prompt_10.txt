@@ -1,0 +1,17 @@
+Gama Mathurin
+Subject I
+
+
+Starring repositories and projects on GitHub is helpful for programmers because it gives them an 
+effortless way to save projects they find interesting or useful. A star works like a simple bookmark. 
+When you star a repository, you can quickly go back to it later if you want to study the code,
+use it as a reference, or contribute to it. GitHub also lets users search, sort, and filter their
+starred repositories, which makes it easier to stay organized as they find more projects.
+Starring is also good for learning. By collecting starred repositories, programmers can build a small
+library of examples, tools, and resources that help them improve their skills. 
+GitHub can even use the list of starred projects to recommend
+ other related repositories that the user might like.
+Another benefit is that starring a project shows appreciation for the developers who created it.
+ Stars help increase a project’s visibility because GitHub uses 
+star counts when showing popular or trending repositories. This means that 
+starring a project can help it be noticed by more people.
